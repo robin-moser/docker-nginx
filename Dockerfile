@@ -2,7 +2,7 @@
 # Dockerfile: robinmoser/nginx
 # ++++++++++++++++++++++++++++++++++++++
 
-ARG ALPN_VERSION="3.24"
+ARG ALPN_VERSION="3.25"
 ARG S6_VERSION="3.2.3.2"
 ARG S6_ARCH="x86_64"
 
